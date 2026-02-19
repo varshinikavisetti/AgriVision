@@ -1,0 +1,15 @@
+# Node
+node_modules/
+frontend/agrivision/node_modules/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Model files (optional, large)
+backend/*.h5
+
+# OS
+.DS_Store
+Thumbs.db
